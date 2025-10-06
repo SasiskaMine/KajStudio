@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>KajStudio — Дизайн, сайты, анимация</title>
+	<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+	<style>
+		body {
+			margin: 0;
+			font-family: 'Montserrat', Arial, sans-serif;
+			background: #f7f7fa;
+			color: #222;
+		}
+		header {
+			background: linear-gradient(90deg, #6a11cb 0%, #2575fc 100%);
+			color: #fff;
+			padding: 40px 0 30px 0;
+			text-align: center;
+		}
+		header h1 {
+			margin: 0;
+			font-size: 2.8rem;
+			font-weight: 700;
+			letter-spacing: 2px;
+		}
+		header p {
+			margin-top: 15px;
+			font-size: 1.3rem;
+			font-weight: 400;
+		}
+		nav {
+			margin-top: 25px;
+		}
+		nav a {
+			color: #fff;
+			text-decoration: none;
+			margin: 0 18px;
+			font-weight: 500;
+			font-size: 1.1rem;
+			transition: text-shadow 0.2s;
+		}
+		nav a:hover {
+			text-shadow: 0 0 8px #fff;
+		}
+		section {
+			max-width: 900px;
+			margin: 40px auto;
+			background: #fff;
+			border-radius: 18px;
+			box-shadow: 0 4px 24px rgba(80,80,120,0.08);
+			padding: 40px 32px;
+		}
+		.services {
+			display: flex;
+			flex-wrap: wrap;
+			gap: 32px;
+			justify-content: center;
+			margin-top: 30px;
+		}
+		.service {
+			flex: 1 1 220px;
+			background: #f0f4ff;
+			border-radius: 12px;
+			padding: 28px 20px;
+			text-align: center;
+			box-shadow: 0 2px 12px rgba(120,120,180,0.07);
+			transition: transform 0.2s;
+		}
+		.service:hover {
+			transform: translateY(-6px) scale(1.04);
+		}
+		.service-icon {
+			font-size: 2.7rem;
+			margin-bottom: 18px;
+		}
+		.service-title {
+			font-size: 1.25rem;
+			font-weight: 600;
+			margin-bottom: 10px;
+		}
+		.service-desc {
+			font-size: 1rem;
+			color: #444;
+		}
+		.about {
+			margin-top: 30px;
+			font-size: 1.1rem;
+			color: #333;
+		}
+		footer {
+			text-align: center;
+			padding: 28px 0 18px 0;
+			color: #888;
+			font-size: 1rem;
+		}
+		@media (max-width: 700px) {
+			section {
+				padding: 24px 8px;
+			}
+			.services {
+				flex-direction: column;
+				gap: 18px;
+			}
+		}
+	</style>
+</head>
+<body>
+	<header>
+		<h1>KajStudio</h1>
+		<p>Дизайн • Создание сайтов • Анимация</p>
+		<nav>
+			<a href="#services">Услуги</a>
+			<a href="#about">О компании</a>
+			<a href="#contact">Контакты</a>
+		</nav>
+	</header>
+	<section id="services">
+		<h2 style="text-align:center;">Наши услуги</h2>
+		<div class="services">
+			<div class="service">
+				<div class="service-icon">🎨</div>
+				<div class="service-title">Дизайн</div>
+				<div class="service-desc">Разработка фирменного стиля, UI/UX, графика для брендов и проектов.</div>
+			</div>
+			<div class="service">
+				<div class="service-icon">💻</div>
+				<div class="service-title">Создание сайтов</div>
+				<div class="service-desc">Верстка, программирование, адаптивные сайты под любые задачи и устройства.</div>
+			</div>
+			<div class="service">
+				<div class="service-icon">✨</div>
+				<div class="service-title">Анимация</div>
+				<div class="service-desc">Моушн-дизайн, анимация интерфейсов, рекламные ролики и презентации.</div>
+			</div>
+		</div>
+	</section>
+	<section id="about">
+		<h2 style="text-align:center;">О компании</h2>
+		<div class="about">
+			<p>KajStudio — команда профессионалов, объединённых любовью к современному дизайну и технологиям. Мы создаём уникальные решения для бизнеса, делая акцент на креативность, качество и результат. Наши проекты — это синтез эстетики и функциональности.</p>
+		</div>
+	</section>
+	<section id="contact">
+		<h2 style="text-align:center;">Контакты</h2>
+		<div style="text-align:center; font-size:1.1rem; margin-top:18px;">
+			<p>Email: <a href="mailto:kajstudiorussia@list.ru">info@kajstudiorussia@list.ru</a></p>
+			<p>Телефон: <a href="tel:+79991234567">+8 953 951 57 94</a></p>
+			<p>Мы в соцсетях: <a href="#" style="color:#2575fc;" onclick="alert('Скоро будет!')">Youtube</a> | <a href="https://www.t.me/KajStudioRussia" style="color:#2575fc;">Telegram</a></p>
+		</div>
+	</section>
+	<footer>
+		&copy; 2025 KajStudio. Все права защищены.
+	</footer>
+</body>
+</html>
